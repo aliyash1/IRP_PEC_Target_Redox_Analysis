@@ -1,0 +1,1 @@
+#euclidean distance from fe-s type

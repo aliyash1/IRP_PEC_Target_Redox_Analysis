@@ -1,0 +1,18 @@
+[{
+ "name": "BFR_ECOLI",
+ "modelSeeds": [
+  "452462499"
+ ],
+ "sequences": [
+  {
+   "proteinChain": {
+    "sequence": "MKGDTKVINYLNKLLGNELVAINQYFLHARMFKNWGLKRLNDVEYHESIDEMKHADRYIERILFLEGLPNLQDLGKLNIGEDVEEMLRSDLALELDGAKNLREAIGYADSVHDYVSRDMMIEILRDEEGHIDWLETELDLIQKMGLQNYLQAQIREEG",
+    "count": 1,
+    "useStructureTemplate": true
+   }
+  }
+ ],
+ "dialect": "alphafoldserver",
+ "version": 3
+}
+]

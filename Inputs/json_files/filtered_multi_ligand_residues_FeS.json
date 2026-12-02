@@ -1,0 +1,399 @@
+[
+    {
+        "protein": "ILVD_ECOLI",
+        "cofactors": [
+            {
+                "name": "Mg(2+)",
+                "label": 1,
+                "residues": [
+                    81,
+                    123,
+                    124,
+                    491
+                ]
+            },
+            {
+                "name": "[2Fe-2S] cluster",
+                "label": 1,
+                "residues": [
+                    122,
+                    195
+                ]
+            }
+        ]
+    },
+    {
+        "protein": "ADHE_ECOLI",
+        "cofactors": [
+            {
+                "name": "NAD(+)",
+                "label": 1,
+                "residues": [
+                    110,
+                    195,
+                    213,
+                    335,
+                    419
+                ]
+            },
+            {
+                "name": "NAD(+)",
+                "label": 2,
+                "residues": [
+                    487,
+                    519,
+                    546,
+                    610,
+                    619
+                ]
+            },
+            {
+                "name": "Fe cation",
+                "label": 1,
+                "residues": [
+                    653,
+                    657,
+                    723,
+                    737
+                ]
+            }
+        ]
+    },
+    {
+        "protein": "FUCO_ECOLI",
+        "cofactors": [
+            {
+                "name": "NAD(+)",
+                "label": 1,
+                "residues": [
+                    38,
+                    70,
+                    97,
+                    139,
+                    148,
+                    161,
+                    180,
+                    276,
+                    341
+                ]
+            },
+            {
+                "name": "Fe cation",
+                "label": 1,
+                "residues": [
+                    195,
+                    199,
+                    262,
+                    276
+                ]
+            }
+        ]
+    },
+    {
+        "protein": "CODA_ECOLI",
+        "cofactors": [
+            {
+                "name": "Fe(2+)",
+                "label": 1,
+                "residues": [
+                    62,
+                    64,
+                    215,
+                    314
+                ]
+            },
+            {
+                "name": "Zn(2+)",
+                "label": 1,
+                "residues": [
+                    62,
+                    64,
+                    215,
+                    314
+                ]
+            }
+        ]
+    },
+    {
+        "protein": "DING_ECOLI",
+        "cofactors": [
+            {
+                "name": "ATP",
+                "label": 1,
+                "residues": [
+                    26,
+                    31,
+                    60,
+                    61,
+                    599,
+                    656,
+                    659
+                ]
+            },
+            {
+                "name": "[4Fe-4S] cluster",
+                "label": 1,
+                "residues": [
+                    120,
+                    194,
+                    199,
+                    205
+                ]
+            }
+        ]
+    },
+    {
+        "protein": "FADH_ECOLI",
+        "cofactors": [
+            {
+                "name": "FMN",
+                "label": 1,
+                "residues": [
+                    25,
+                    59,
+                    101,
+                    215,
+                    289,
+                    311
+                ]
+            },
+            {
+                "name": "[4Fe-4S] cluster",
+                "label": 1,
+                "residues": [
+                    335,
+                    338,
+                    342,
+                    354
+                ]
+            },
+            {
+                "name": "FAD",
+                "label": 1,
+                "residues": [
+                    340,
+                    385,
+                    404,
+                    412,
+                    422,
+                    449,
+                    649,
+                    656
+                ]
+            },
+            {
+                "name": "NADP(+)",
+                "label": 1,
+                "residues": [
+                    340,
+                    563,
+                    654
+                ]
+            }
+        ]
+    },
+    {
+        "protein": "YOAA_ECOLI",
+        "cofactors": [
+            {
+                "name": "ATP",
+                "label": 1,
+                "residues": [
+                    45
+                ]
+            },
+            {
+                "name": "[4Fe-4S] cluster",
+                "label": 1,
+                "residues": [
+                    108,
+                    168,
+                    173,
+                    179
+                ]
+            }
+        ]
+    },
+    {
+        "protein": "THIC_ECOLI",
+        "cofactors": [
+            {
+                "name": "Zn(2+)",
+                "label": 1,
+                "residues": [
+                    437,
+                    501
+                ]
+            },
+            {
+                "name": "[4Fe-4S] cluster",
+                "label": 1,
+                "residues": [
+                    581,
+                    584,
+                    589
+                ]
+            }
+        ]
+    },
+    {
+        "protein": "MOAA_ECOLI",
+        "cofactors": [
+            {
+                "name": "GTP",
+                "label": 1,
+                "residues": [
+                    17,
+                    68,
+                    99,
+                    160,
+                    262
+                ]
+            },
+            {
+                "name": "[4Fe-4S] cluster",
+                "label": 1,
+                "residues": [
+                    24,
+                    28,
+                    31
+                ]
+            },
+            {
+                "name": "[4Fe-4S] cluster",
+                "label": 2,
+                "residues": [
+                    257,
+                    260,
+                    274
+                ]
+            }
+        ]
+    },
+    {
+        "protein": "NORV_ECOLI",
+        "cofactors": [
+            {
+                "name": "Fe cation",
+                "label": 1,
+                "residues": [
+                    79,
+                    81,
+                    147,
+                    166
+                ]
+            },
+            {
+                "name": "Fe cation",
+                "label": 2,
+                "residues": [
+                    83,
+                    166,
+                    227
+                ]
+            },
+            {
+                "name": "FMN",
+                "label": 1,
+                "residues": [
+                    260,
+                    342
+                ]
+            },
+            {
+                "name": "Fe cation",
+                "label": 3,
+                "residues": [
+                    428,
+                    431,
+                    461,
+                    464
+                ]
+            }
+        ]
+    },
+    {
+        "protein": "CPDA_ECOLI",
+        "cofactors": [
+            {
+                "name": "Fe cation",
+                "label": 1,
+                "residues": [
+                    22,
+                    24,
+                    64,
+                    205
+                ]
+            },
+            {
+                "name": "AMP",
+                "label": 1,
+                "residues": [
+                    24,
+                    64,
+                    94,
+                    205
+                ]
+            },
+            {
+                "name": "Fe cation",
+                "label": 2,
+                "residues": [
+                    64,
+                    94,
+                    164,
+                    203
+                ]
+            }
+        ]
+    },
+    {
+        "protein": "QUEE_ECOLI",
+        "cofactors": [
+            {
+                "name": "[4Fe-4S] cluster",
+                "label": 1,
+                "residues": [
+                    31,
+                    35,
+                    38
+                ]
+            },
+            {
+                "name": "Mg(2+)",
+                "label": 1,
+                "residues": [
+                    40
+                ]
+            }
+        ]
+    },
+    {
+        "protein": "EUTG_ECOLI",
+        "cofactors": [
+            {
+                "name": "NAD(+)",
+                "label": 1,
+                "residues": [
+                    57,
+                    116,
+                    156,
+                    178,
+                    197,
+                    295,
+                    354
+                ]
+            },
+            {
+                "name": "Fe cation",
+                "label": 1,
+                "residues": [
+                    212,
+                    216,
+                    281,
+                    295
+                ]
+            }
+        ]
+    }
+]

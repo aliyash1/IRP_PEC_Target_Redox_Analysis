@@ -1,4 +1,9 @@
 protein,source_folder,cofactor_name,cofactor_label,centroid_x,centroid_y,centroid_z,structure_file
+FER_ECOLI,AF_PECs,[2Fe-2S] cluster,1,7.059999465942383,1.4902498722076416,4.467750072479248,Inputs/Structures/Protein_AF_structures/AF_PECs/fer_ecoli/fold_fer_ecoli_model_0.cif
+NRFC_ECOLI,AF_PECs,[4Fe-4S] cluster,1,1.9827500581741333,-17.191749572753906,3.600250005722046,Inputs/Structures/Protein_AF_structures/AF_PECs/nrfc_ecoli/fold_nrfc_ecoli_model_0.cif
+NRFC_ECOLI,AF_PECs,[4Fe-4S] cluster,2,-7.225749969482422,-8.945249557495117,3.771249771118164,Inputs/Structures/Protein_AF_structures/AF_PECs/nrfc_ecoli/fold_nrfc_ecoli_model_0.cif
+NRFC_ECOLI,AF_PECs,[4Fe-4S] cluster,3,-2.3355000019073486,4.159999847412109,-2.177500009536743,Inputs/Structures/Protein_AF_structures/AF_PECs/nrfc_ecoli/fold_nrfc_ecoli_model_0.cif
+NRFC_ECOLI,AF_PECs,[4Fe-4S] cluster,4,-12.449749946594238,7.7285003662109375,-7.862000465393066,Inputs/Structures/Protein_AF_structures/AF_PECs/nrfc_ecoli/fold_nrfc_ecoli_model_0.cif
 YCCM_ECOLI,AF_PECs,[4Fe-4S] cluster,1,15.380000114440918,10.190750122070312,19.006500244140625,Inputs/Structures/Protein_AF_structures/AF_PECs/yccm_ecoli/fold_yccm_ecoli_model_0.cif
 YCCM_ECOLI,AF_PECs,[4Fe-4S] cluster,2,7.771249771118164,5.1217498779296875,10.463750839233398,Inputs/Structures/Protein_AF_structures/AF_PECs/yccm_ecoli/fold_yccm_ecoli_model_0.cif
 YGFS_ECOLI,AF_PECs,[4Fe-4S] cluster,1,6.527750015258789,-8.39175033569336,7.490750312805176,Inputs/Structures/Protein_AF_structures/AF_PECs/ygfs_ecoli/fold_ygfs_ecoli_model_0.cif
@@ -14,6 +19,9 @@ YSAA_ECOLI,AF_PECs,[4Fe-4S] cluster,4,5.970750331878662,7.008999824523926,-13.82
 ACNA_ECOLI,AF_Targets,[4Fe-4S] cluster,1,10.371333122253418,3.633666753768921,0.5360000133514404,Inputs/Structures/Protein_AF_structures/AF_Targets/acna_ecoli/fold_acna_ecoli_model_0.cif
 ACNB_ECOLI,AF_Targets,substrate,1,4.0273332595825195,4.448667049407959,-6.414833068847656,Inputs/Structures/Protein_AF_structures/AF_Targets/acnb_ecoli/fold_acnb_ecoli_model_0.cif
 ACNB_ECOLI,AF_Targets,[4Fe-4S] cluster,1,-1.3910001516342163,5.441333770751953,-14.285000801086426,Inputs/Structures/Protein_AF_structures/AF_Targets/acnb_ecoli/fold_acnb_ecoli_model_0.cif
+ADHE_ECOLI,AF_Targets,NAD(+),1,-20.6127986907959,5.115000247955322,30.31260108947754,Inputs/Structures/Protein_AF_structures/AF_Targets/adhe_ecoli/fold_adhe_ecoli_model_0.cif
+ADHE_ECOLI,AF_Targets,NAD(+),2,29.94179916381836,-13.589401245117188,-15.960199356079102,Inputs/Structures/Protein_AF_structures/AF_Targets/adhe_ecoli/fold_adhe_ecoli_model_0.cif
+ADHE_ECOLI,AF_Targets,Fe cation,1,19.71824836730957,-16.763750076293945,-24.053998947143555,Inputs/Structures/Protein_AF_structures/AF_Targets/adhe_ecoli/fold_adhe_ecoli_model_0.cif
 AEGA_ECOLI,AF_Targets,[4Fe-4S] cluster,1,-0.21050000190734863,-3.118000030517578,-21.589500427246094,Inputs/Structures/Protein_AF_structures/AF_Targets/aega_ecoli/fold_aega_ecoli_model_0.cif
 AEGA_ECOLI,AF_Targets,[4Fe-4S] cluster,2,8.941750526428223,-11.281749725341797,-21.761999130249023,Inputs/Structures/Protein_AF_structures/AF_Targets/aega_ecoli/fold_aega_ecoli_model_0.cif
 AEGA_ECOLI,AF_Targets,[4Fe-4S] cluster,3,19.85099983215332,-4.953750133514404,-30.382251739501953,Inputs/Structures/Protein_AF_structures/AF_Targets/aega_ecoli/fold_aega_ecoli_model_0.cif
@@ -26,6 +34,10 @@ ASLB_ECOLI,AF_Targets,[4Fe-4S] cluster,1,5.36133337020874,-0.2546667158603668,13
 ASLB_ECOLI,AF_Targets,S-adenosyl-L-methionine,1,5.286250114440918,-2.666749954223633,10.563249588012695,Inputs/Structures/Protein_AF_structures/AF_Targets/aslb_ecoli/fold_aslb_ecoli_model_0.cif
 ASLB_ECOLI,AF_Targets,[4Fe-4S] cluster,2,-2.461249828338623,9.999000549316406,-3.321500062942505,Inputs/Structures/Protein_AF_structures/AF_Targets/aslb_ecoli/fold_aslb_ecoli_model_0.cif
 ASLB_ECOLI,AF_Targets,[4Fe-4S] cluster,3,8.439000129699707,11.07800006866455,-14.528749465942383,Inputs/Structures/Protein_AF_structures/AF_Targets/aslb_ecoli/fold_aslb_ecoli_model_0.cif
+BFR_ECOLI,AF_Targets,Fe cation,1,-2.590750217437744,2.952249765396118,-1.4277499914169312,Inputs/Structures/Protein_AF_structures/AF_Targets/bfr_ecoli/fold_bfr_ecoli_model_0.cif
+BFR_ECOLI,AF_Targets,Fe cation,3,0.6384999752044678,-1.2674999237060547,-7.794500350952148,Inputs/Structures/Protein_AF_structures/AF_Targets/bfr_ecoli/fold_bfr_ecoli_model_0.cif
+BFR_ECOLI,AF_Targets,Fe cation,2,-2.6875,-2.319000005722046,0.6520000100135803,Inputs/Structures/Protein_AF_structures/AF_Targets/bfr_ecoli/fold_bfr_ecoli_model_0.cif
+BFR_ECOLI,AF_Targets,heme b,1,0.7020000219345093,5.7729997634887695,-6.0929999351501465,Inputs/Structures/Protein_AF_structures/AF_Targets/bfr_ecoli/fold_bfr_ecoli_model_0.cif
 BIOB_ECOLI,AF_Targets,[4Fe-4S] cluster,1,-15.389666557312012,-8.954666137695312,-6.60366678237915,Inputs/Structures/Protein_AF_structures/AF_Targets/biob_ecoli/fold_biob_ecoli_model_0.cif
 BIOB_ECOLI,AF_Targets,[2Fe-2S] cluster,1,1.0097498893737793,-5.128999710083008,1.0747499465942383,Inputs/Structures/Protein_AF_structures/AF_Targets/biob_ecoli/fold_biob_ecoli_model_0.cif
 CODA_ECOLI,AF_Targets,Fe(2+),1,-5.651749610900879,3.532249927520752,-2.2662501335144043,Inputs/Structures/Protein_AF_structures/AF_Targets/coda_ecoli/fold_coda_ecoli_model_0.cif
@@ -34,12 +46,17 @@ CODA_ECOLI,AF_Targets,substrate,1,-14.146499633789062,4.328499794006348,-2.61450
 CPDA_ECOLI,AF_Targets,Fe cation,1,-8.255999565124512,-4.85474967956543,5.242499828338623,Inputs/Structures/Protein_AF_structures/AF_Targets/cpda_ecoli/fold_cpda_ecoli_model_0.cif
 CPDA_ECOLI,AF_Targets,AMP,1,-9.707249641418457,-3.4272499084472656,3.8152499198913574,Inputs/Structures/Protein_AF_structures/AF_Targets/cpda_ecoli/fold_cpda_ecoli_model_0.cif
 CPDA_ECOLI,AF_Targets,Fe cation,2,-8.515250205993652,-1.2162500619888306,0.3562498986721039,Inputs/Structures/Protein_AF_structures/AF_Targets/cpda_ecoli/fold_cpda_ecoli_model_0.cif
+D2HDH_ECOLI,AF_Targets,(R)-2-hydroxyglutarate,1,-6.676499843597412,9.421499252319336,-10.493000030517578,Inputs/Structures/Protein_AF_structures/AF_Targets/d2hdh_ecoli/fold_d2hdh_ecoli_model_0.cif
+D2HDH_ECOLI,AF_Targets,[4Fe-4S] cluster,1,-0.6430000066757202,-0.2047499418258667,10.075249671936035,Inputs/Structures/Protein_AF_structures/AF_Targets/d2hdh_ecoli/fold_d2hdh_ecoli_model_0.cif
+DEF_ECOLI,AF_Targets,Fe cation,1,-3.615666389465332,-1.7730001211166382,2.3443334102630615,Inputs/Structures/Protein_AF_structures/AF_Targets/def_ecoli/fold_def_ecoli_model_0.cif
 DING_ECOLI,AF_Targets,ATP,1,-4.285000324249268,-11.280999183654785,-16.74142837524414,Inputs/Structures/Protein_AF_structures/AF_Targets/ding_ecoli/fold_ding_ecoli_model_0.cif
 DING_ECOLI,AF_Targets,[4Fe-4S] cluster,1,15.606999397277832,-15.128999710083008,17.208749771118164,Inputs/Structures/Protein_AF_structures/AF_Targets/ding_ecoli/fold_ding_ecoli_model_0.cif
 DMSA_ECOLI,AF_Targets,[4Fe-4S] cluster,1,-10.248499870300293,-4.61400032043457,6.010000228881836,Inputs/Structures/Protein_AF_structures/AF_Targets/dmsa_ecoli/fold_dmsa_ecoli_model_0.cif
 DMSA_ECOLI,AF_Targets,Mo-bis(molybdopterin guanine dinucleotide),1,3.604153633117676,3.2774617671966553,1.2519230842590332,Inputs/Structures/Protein_AF_structures/AF_Targets/dmsa_ecoli/fold_dmsa_ecoli_model_0.cif
 EDD_ECOLI,AF_Targets,[4Fe-4S] cluster,1,-5.725500106811523,-5.049499988555908,9.204999923706055,Inputs/Structures/Protein_AF_structures/AF_Targets/edd_ecoli/fold_edd_ecoli_model_0.cif
+END3_ECOLI,AF_Targets,[4Fe-4S] cluster,1,8.422499656677246,7.397749900817871,17.36225128173828,Inputs/Structures/Protein_AF_structures/AF_Targets/end3_ecoli/fold_end3_ecoli_model_0.cif
 EPMB_ECOLI,AF_Targets,[4Fe-4S] cluster,1,-7.152000427246094,-0.2540000379085541,-1.5236667394638062,Inputs/Structures/Protein_AF_structures/AF_Targets/epmb_ecoli/fold_epmb_ecoli_model_0.cif
+ERPA_ECOLI,AF_Targets,iron-sulfur cluster,1,7.289666652679443,2.9580001831054688,14.362667083740234,Inputs/Structures/Protein_AF_structures/AF_Targets/erpa_ecoli/fold_erpa_ecoli_model_0.cif
 EUTG_ECOLI,AF_Targets,NAD(+),1,-1.2221429347991943,8.126856803894043,-5.116857051849365,Inputs/Structures/Protein_AF_structures/AF_Targets/eutg_ecoli/fold_eutg_ecoli_model_0.cif
 EUTG_ECOLI,AF_Targets,Fe cation,1,4.516499996185303,-0.8039999008178711,-3.984750270843506,Inputs/Structures/Protein_AF_structures/AF_Targets/eutg_ecoli/fold_eutg_ecoli_model_0.cif
 FADH_ECOLI,AF_Targets,FMN,1,5.904333114624023,-4.3516669273376465,-8.90783405303955,Inputs/Structures/Protein_AF_structures/AF_Targets/fadh_ecoli/fold_fadh_ecoli_model_0.cif
@@ -162,6 +179,7 @@ YNFF_ECOLI,AF_Targets,[4Fe-4S] cluster,1,9.784500122070312,8.997249603271484,1.9
 YNFF_ECOLI,AF_Targets,Mo-bis(molybdopterin guanine dinucleotide),1,-5.285999774932861,0.45399999618530273,-1.3300000429153442,Inputs/Structures/Protein_AF_structures/AF_Targets/ynff_ecoli/fold_ynff_ecoli_model_0.cif
 YOAA_ECOLI,AF_Targets,ATP,1,-6.577000141143799,-8.008999824523926,18.2810001373291,Inputs/Structures/Protein_AF_structures/AF_Targets/yoaa_ecoli/fold_yoaa_ecoli_model_0.cif
 YOAA_ECOLI,AF_Targets,[4Fe-4S] cluster,1,17.246000289916992,16.961000442504883,-3.66225004196167,Inputs/Structures/Protein_AF_structures/AF_Targets/yoaa_ecoli/fold_yoaa_ecoli_model_0.cif
+BFD_ECOLI,AF_Prots_both_types,[2Fe-2S] cluster,1,5.105250358581543,12.644499778747559,-1.190500020980835,Inputs/Structures/Protein_AF_structures/AF_Prots_both_types/bfd_ecoli/fold_bfd_ecoli_model_0.cif
 HCR_ECOLI,AF_Prots_both_types,[2Fe-2S] cluster,1,0.7922499775886536,7.007499694824219,-10.313499450683594,Inputs/Structures/Protein_AF_structures/AF_Prots_both_types/hcr_ecoli/fold_hcr_ecoli_model_0.cif
 HYDN_ECOLI,AF_Prots_both_types,[4Fe-4S] cluster,1,-1.096750020980835,1.5812499523162842,-14.663249969482422,Inputs/Structures/Protein_AF_structures/AF_Prots_both_types/hydn_ecoli/fold_hydn_ecoli_model_0.cif
 HYDN_ECOLI,AF_Prots_both_types,[4Fe-4S] cluster,2,-1.2552499771118164,-4.340000152587891,-3.8575000762939453,Inputs/Structures/Protein_AF_structures/AF_Prots_both_types/hydn_ecoli/fold_hydn_ecoli_model_0.cif

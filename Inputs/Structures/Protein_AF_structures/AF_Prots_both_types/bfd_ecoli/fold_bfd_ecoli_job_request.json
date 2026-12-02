@@ -1,0 +1,18 @@
+[{
+ "name": "BFD_ECOLI",
+ "modelSeeds": [
+  "1864440334"
+ ],
+ "sequences": [
+  {
+   "proteinChain": {
+    "sequence": "MYVCLCNGISDKKIRQAVRQFSPHSFQQLKKFIPVGNQCGKCVRAAREVMEDELMQLPEFKESA",
+    "count": 1,
+    "useStructureTemplate": true
+   }
+  }
+ ],
+ "dialect": "alphafoldserver",
+ "version": 3
+}
+]

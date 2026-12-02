@@ -1,0 +1,18 @@
+[{
+ "name": "ERPA_ECOLI",
+ "modelSeeds": [
+  "840539792"
+ ],
+ "sequences": [
+  {
+   "proteinChain": {
+    "sequence": "MSDDVALPLEFTDAAANKVKSLIADEDNPNLKLRVYITGGGCSGFQYGFTFDDQVNEGDMTIEKQGVGLVVDPMSLQYLVGGSVDYTEGLEGSRFIVTNPNAKSTCGCGSSFSI",
+    "count": 1,
+    "useStructureTemplate": true
+   }
+  }
+ ],
+ "dialect": "alphafoldserver",
+ "version": 3
+}
+]

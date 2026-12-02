@@ -1,0 +1,8 @@
+{
+  "structure": "P25516_C_stripped",
+  "input": "/Users/aliyashilanova/Downloads/IRP_my_repo/IRP_PEC_Target_Redox_Analysis/AMBER_test/alphafill_pdb/P25516_C_stripped",
+  "status": "failed",
+  "warnings": [],
+  "clusters": [],
+  "error": "[Errno 2] No such file or directory: 'alphafill_pdb/P25516_C_stripped'"
+}
