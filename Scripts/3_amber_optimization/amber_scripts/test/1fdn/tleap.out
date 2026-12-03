@@ -1,0 +1,341 @@
+-I: Adding /Users/aliyashilanova/miniforge3/envs/ambertools/dat/leap/prep to search path.
+-I: Adding /Users/aliyashilanova/miniforge3/envs/ambertools/dat/leap/lib to search path.
+-I: Adding /Users/aliyashilanova/miniforge3/envs/ambertools/dat/leap/parm to search path.
+-I: Adding /Users/aliyashilanova/miniforge3/envs/ambertools/dat/leap/cmd to search path.
+-f: Source leap.in.
+
+Welcome to LEaP!
+(no leaprc in search path)
+Sourcing: ./leap.in
+----- Source: /Users/aliyashilanova/miniforge3/envs/ambertools/dat/leap/cmd/leaprc.protein.ff19SB
+----- Source of /Users/aliyashilanova/miniforge3/envs/ambertools/dat/leap/cmd/leaprc.protein.ff19SB done
+Log file: ./leap.log
+Loading parameters: /Users/aliyashilanova/miniforge3/envs/ambertools/dat/leap/parm/parm19.dat
+Reading title:
+PARM99 + frcmod.ff99SB + frcmod.parmbsc0 + OL3 for RNA + ff19SB
+Loading parameters: /Users/aliyashilanova/miniforge3/envs/ambertools/dat/leap/parm/frcmod.ff19SB
+Reading force field modification type file (frcmod)
+Reading title:
+ff19SB AA-specific backbone CMAPs for protein 07/25/2019
+Loading library: /Users/aliyashilanova/miniforge3/envs/ambertools/dat/leap/lib/amino19.lib
+Loading library: /Users/aliyashilanova/miniforge3/envs/ambertools/dat/leap/lib/aminoct12.lib
+Loading library: /Users/aliyashilanova/miniforge3/envs/ambertools/dat/leap/lib/aminont12.lib
+----- Source: /Users/aliyashilanova/miniforge3/envs/ambertools/dat/leap/cmd/leaprc.water.opc
+----- Source of /Users/aliyashilanova/miniforge3/envs/ambertools/dat/leap/cmd/leaprc.water.opc done
+Loading library: /Users/aliyashilanova/miniforge3/envs/ambertools/dat/leap/lib/atomic_ions.lib
+Loading library: /Users/aliyashilanova/miniforge3/envs/ambertools/dat/leap/lib/solvents.lib
+Loading parameters: /Users/aliyashilanova/miniforge3/envs/ambertools/dat/leap/parm/frcmod.opc
+Reading force field modification type file (frcmod)
+Reading title:
+Parameters for OPC water (JPCL, 2014, 5 (21), pp 3863-3871)
+Loading parameters: /Users/aliyashilanova/miniforge3/envs/ambertools/dat/leap/parm/frcmod.ionslm_126_opc
+Reading force field modification type file (frcmod)
+Reading title:
+Li/Merz ion parameters of atomic ions for the OPC water model (12-6 set)
+Loading parameters: /Users/aliyashilanova/miniforge3/envs/ambertools/dat/leap/parm/frcmod.ionslm_126_opc
+Reading force field modification type file (frcmod)
+Reading title:
+Li/Merz ion parameters of atomic ions for the OPC water model (12-6 set)
+Loading parameters: ./FeS_twoplus.frcmod
+Reading force field modification type file (frcmod)
+Reading title:
+Teo, Migliore, Beratan et al. Chem. Sci. 2020, 11, 7076 (SI Tables) - [Fe4S4]2+(Cys)4
+Loading Mol2 file: ./FSJ_core.mol2
+Reading MOLECULE named FSJ
+Loading library: ./C1J.lib
+Loading library: ./C2J.lib
+Loading library: ./C3J.lib
+Loading library: ./C4J.lib
+Loading PDB file: ./clean.pdb
+  total atoms in file: 396
+  Leap added 343 missing atoms according to residue templates:
+       343 H / lone pairs
+Checking Unit.
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Warning!
+The unperturbed charge of the unit (-12.000000) is not zero.
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+Ignoring the warning from Unit Checking.
+
+Building topology.
+Building atom parameters.
+Building bond parameters.
+Building angle parameters.
+Building proper torsion parameters.
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 730 731 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 729 731 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 729 730 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 728 731 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 728 729 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 728 730 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 726 727 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 725 727 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 725 726 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 724 727 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 724 725 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 724 726 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 738 739 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 737 739 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 737 738 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 736 739 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 736 737 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 736 738 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 734 735 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 733 735 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 733 734 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 732 735 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 732 733 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 732 734 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+Building improper torsion parameters.
+ total 140 improper torsions applied
+Building H-Bond parameters.
+Incorporating Non-Bonded adjustments.
+Not Marking per-residue atom chain types.
+Marking per-residue atom chain types.
+  (Residues lacking connect0/connect1 - 
+   these don't have chain types marked:
+
+	res	total affected
+
+	C1J	2
+	C2J	2
+	C3J	2
+	C4J	2
+	CALA	1
+	FSJ	2
+	NALA	1
+  )
+ (no restraints)
+  Solute vdw bounding box:              30.275 28.994 26.150
+  Total bounding box for atom centers:  50.275 48.994 46.150
+  Solvent unit box:                     18.865 18.478 19.006
+  Total vdw box size:                   53.605 51.953 49.283 angstroms.
+  Volume: 137248.585 A^3 
+  Total mass 62310.202 amu,  Density 0.754 g/cc
+  Added 3113 residues.
+12 Na+ ions required to neutralize.
+Adding 12 counter ions to "mol". 3101 solvent molecules will remain.
+0: Placed Na+ in mol at (20.99, -0.95, -7.28).
+0: Placed Na+ in mol at (-20.52, -2.31, 6.50).
+0: Placed Na+ in mol at (-9.42, -10.95, 11.86).
+0: Placed Na+ in mol at (-14.60, -0.76, -2.64).
+0: Placed Na+ in mol at (15.37, -10.66, -9.64).
+0: Placed Na+ in mol at (-17.24, -13.76, -4.59).
+0: Placed Na+ in mol at (-7.25, -23.21, 20.13).
+0: Placed Na+ in mol at (3.70, 11.33, 11.32).
+0: Placed Na+ in mol at (-2.03, 21.05, 7.46).
+0: Placed Na+ in mol at (-24.43, 20.07, -2.41).
+0: Placed Na+ in mol at (-12.18, 5.72, -10.19).
+0: Placed Na+ in mol at (23.13, 17.72, -21.64).
+ 0.000000 0 1 0
+0 Cl- ion required to neutralize.
+Checking Unit.
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+Ignoring the warnings from Unit Checking.
+
+Building topology.
+Building atom parameters.
+Building bond parameters.
+Building angle parameters.
+Building proper torsion parameters.
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 730 731 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 729 731 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 729 730 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 728 731 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 728 729 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 728 730 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 726 727 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 725 727 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 725 726 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 724 727 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 724 725 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 724 726 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 738 739 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 737 739 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 737 738 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 736 739 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 736 737 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 736 738 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 734 735 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 733 735 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 733 734 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 732 735 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 732 733 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Note.
+1-4: angle 732 734 duplicates bond ('triangular' bond) or angle ('square' bond)
+
+Building improper torsion parameters.
+ total 140 improper torsions applied
+Building H-Bond parameters.
+Incorporating Non-Bonded adjustments.
+Not Marking per-residue atom chain types.
+Marking per-residue atom chain types.
+  (Residues lacking connect0/connect1 - 
+   these don't have chain types marked:
+
+	res	total affected
+
+	C1J	2
+	C2J	2
+	C3J	2
+	C4J	2
+	CALA	1
+	FSJ	2
+	NALA	1
+  )
+ (no restraints)
+Writing pdb file: system_leap.pdb
+   printing CRYST1 record to PDB file with box info
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Warning!
+ Converting N-terminal residue name to PDB format: NALA -> ALA
+
+/Users/aliyashilanova/miniforge3/envs/ambertools/bin/teLeap: Warning!
+ Converting C-terminal residue name to PDB format: CALA -> ALA
+	Quit
+
+Exiting LEaP: Errors = 0; Warnings = 3; Notes = 50.
